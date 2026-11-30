@@ -1,59 +1,71 @@
 # IT Weekly Intelligence Briefing
 **Period:** November 23 – November 30, 2026  
-**Generated:** 2026-11-30 11:00 UTC  
-**Items reviewed:** 89  
+**Generated:** 2026-11-30 21:27 UTC  
+**Items reviewed:** 80  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _RuneScape dev discloses breach, warns players to change passwords_  
+   _Turnitin confirms student data exposed in education platform breach_  
    Source: BleepingComputer  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Boston Scientific Data Breach Exposes 177,000 People_  
-   Source: SecurityWeek  
+   _German drugstore dm discloses Bazaarvoice customer data breach_  
+   Source: BleepingComputer  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _easyDNS data breach exposes customer personal info, AWS keys_  
-   Source: BleepingComputer  
+   _SAT Administrator College Board Breached in AI-Assisted Attack_  
+   Source: SecurityWeek  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [RuneScape dev discloses breach, warns players to change passwords](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
+### [Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 30  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Boston Scientific Data Breach Exposes 177,000 People](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
+### [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 30  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [SAT Administrator College Board Breached in AI-Assisted Attack](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
 **Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Nov 30  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [easyDNS data breach exposes customer personal info, AWS keys](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/)
+### [Hackers exploit critical WordPress WP Rocket flaw to breach sites](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 30  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 29  
+### [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Nov 30  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 29  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Nov 28  
+### [⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Nov 30  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ---
 
 ## 🟠 Important — Review This Week
+
+- [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)  
+  **SecurityWeek** · Nov 30 · _General awareness item._  
+
+- [AI agents can cut security corners—and you wouldn’t even notice](https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/)  
+  **BleepingComputer** · Nov 30 · _General awareness item._  
+
+- [Insurance provider Pacific Blue Cross investigates cyberattack](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)  
+  **BleepingComputer** · Nov 30 · _General awareness item._  
+
+- [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)  
+  **The Hacker News** · Nov 30 · _General awareness item._  
 
 - [Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)  
   **The Hacker News** · Nov 30 · _Possible impact to authentication and sign-in flows._  
@@ -64,32 +76,20 @@
 - [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)  
   **SecurityWeek** · Nov 29 · _General awareness item._  
 
-- [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)  
-  **BleepingComputer** · Nov 27 · _General awareness item._  
-
-- [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)  
-  **BleepingComputer** · Nov 27 · _Possible impact to authentication and sign-in flows._  
-
-- [SAP confirms security incident after suspicious GitHub activity](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)  
-  **BleepingComputer** · Nov 27 · _General awareness item._  
-
 - [CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840)  
   **Microsoft Security Response Center** · Nov 27 · _General awareness item._  
-
-- [Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)  
-  **The Hacker News** · Nov 27 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html) — The Hacker News
-- [UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/) — SecurityWeek
-- [ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)](https://isc.sans.edu/diary/rss/33558) — SANS Internet Storm Center
+- [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/) — SecurityWeek
+- [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html) — The Hacker News
+- [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html) — The Hacker News
 - [Backdoored PHP Obfuscator, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33556) — SANS Internet Storm Center
-- [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) — Microsoft Security Blog
-- [Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33544) — SANS Internet Storm Center
+- [AI-powered React2Keys campaign steals secrets from 400 organizations](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) — BleepingComputer
+- [ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 19 critical · 33 important · 37 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 21 critical · 20 important · 39 FYI_
