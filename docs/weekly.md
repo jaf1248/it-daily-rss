@@ -1,6 +1,6 @@
 # IT Weekly Intelligence Briefing
-**Period:** November 22 – November 29, 2026  
-**Generated:** 2026-11-29 18:29 UTC  
+**Period:** November 23 – November 30, 2026  
+**Generated:** 2026-11-30 01:04 UTC  
 **Items reviewed:** 89  
 
 ## ⚡ Top Actions This Week
@@ -83,12 +83,12 @@
 
 ## 🔵 FYI — General Awareness
 
+- [Backdoored PHP Obfuscator, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33556) — SANS Internet Storm Center
+- [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) — Microsoft Security Blog
 - [Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33544) — SANS Internet Storm Center
 - [&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33542) — SANS Internet Storm Center
 - [Wireshark 4.6.10 Released, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33540) — SANS Internet Storm Center
 - [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/) — BleepingComputer
-- [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) — The Hacker News
-- [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/) — BleepingComputer
 
 ---
 
