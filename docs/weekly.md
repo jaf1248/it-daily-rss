@@ -1,53 +1,53 @@
 # IT Weekly Intelligence Briefing
-**Period:** November 25 – December 02, 2026  
-**Generated:** 2026-12-02 13:32 UTC  
-**Items reviewed:** 82  
+**Period:** November 26 – December 03, 2026  
+**Generated:** 2026-12-03 16:16 UTC  
+**Items reviewed:** 89  
 
 ## ⚡ Top Actions This Week
 
-1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million_  
-   Source: SecurityWeek  
+1. **Review and assess impact on your environment.**  
+   _Zero-Click attacks in Microsoft 365 Copilot enabled data theft_  
+   Source: BleepingComputer  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat_  
-   Source: SecurityWeek  
+   _Patches Take Weeks, Here's What to Do Until Then_  
+   Source: The Hacker News  
 
-3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Osaic Wealth Data Breach Affects 3.3 Million Individuals_  
+3. **Validate backups, confirm EDR coverage, and brief incident response team.**  
+   _Accenture Responds to INC Ransomware Group’s Data Theft Claims_  
    Source: SecurityWeek  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 02  
+### [Zero-Click attacks in Microsoft 365 Copilot enabled data theft](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 03  
+**Why it matters:** General awareness item.  
+**Recommended action:** Review and assess impact on your environment.  
+
+### [Patches Take Weeks, Here's What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 03  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat](https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 02  
+### [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 03  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
+
+### [UK announces ransomware payment ban for public sector orgs](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 03  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
+
+### [Port of Rotterdam Authority discloses data breach after cyberattack](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 03  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Osaic Wealth Data Breach Affects 3.3 Million Individuals](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 02  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 01  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 01  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [easyDNS Data Breach Impacts Customer Information](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 01  
+### [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 03  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
@@ -55,41 +55,41 @@
 
 ## 🟠 Important — Review This Week
 
-- [HPE warns of hardcoded credentials in Networking COP platform](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/)  
-  **BleepingComputer** · Dec 02 · _Possible impact to authentication and sign-in flows._  
+- [Django Patches ‘Django4Shell’ Flaw Leading to RCE](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)  
+  **SecurityWeek** · Dec 03 · _General awareness item._  
 
-- [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)  
-  **BleepingComputer** · Dec 01 · _General awareness item._  
+- [HPE Patches Critical Flaws in Central On-Premises Platform](https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/)  
+  **SecurityWeek** · Dec 03 · _Possible impact to authentication and sign-in flows._  
 
-- [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)  
-  **The Hacker News** · Dec 01 · _General awareness item._  
+- [Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/)  
+  **SecurityWeek** · Dec 03 · _General awareness item._  
 
-- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)  
-  **The Hacker News** · Dec 01 · _General awareness item._  
+- [Microsoft: November Windows updates break Autodesk cloud sync](https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/)  
+  **BleepingComputer** · Dec 03 · _General awareness item._  
 
-- [Typo3 CMS Vulnerability Exploited in Attacks](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)  
-  **SecurityWeek** · Dec 01 · _General awareness item._  
+- [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)  
+  **The Hacker News** · Dec 03 · _General awareness item._  
 
-- [CISA orders federal agencies to patch HFS servers by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/)  
-  **BleepingComputer** · Dec 01 · _General awareness item._  
+- [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)  
+  **The Hacker News** · Dec 03 · _General awareness item._  
 
-- [Chromium CVE-2026-87564: Type confusion in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564)  
-  **Microsoft Security Response Center** · Dec 01 · _General awareness item._  
+- [CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732)  
+  **Microsoft Security Response Center** · Dec 02 · _General awareness item._  
 
-- [CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373)  
-  **Microsoft Security Response Center** · Dec 01 · _General awareness item._  
+- [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)  
+  **The Hacker News** · Dec 02 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [WhatsApp blocks logins on iPhones running older iOS versions](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/) — BleepingComputer
-- [Telegram, WhatsApp Urge Users to Immediately Update Older iPhones](https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/) — SecurityWeek
-- [Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html) — The Hacker News
-- [Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance](https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/) — SecurityWeek
-- [UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round](https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/) — SecurityWeek
-- [FBI warns of scammers impersonating European venture capitalists](https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/) — BleepingComputer
+- [GitHub History Exposes Two Years of Chinese Espionage Orders](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/) — SecurityWeek
+- [How Attackers Are Adapting ClickFix Into Longer Attack Chains](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/) — BleepingComputer
+- [Device-code phishing campaign plants rogue devices in 305 Entra tenants](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/) — BleepingComputer
+- [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html) — The Hacker News
+- [Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/) — SecurityWeek
+- [How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks](https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 13 critical · 18 important · 51 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 15 critical · 23 important · 51 FYI_
