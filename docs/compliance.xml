@@ -3,8 +3,66 @@
 <channel>
   <title>Joe — Compliance &amp; Regulatory</title>
   <description>NIST, privacy, cybersecurity compliance, PCI DSS, and IT governance updates.</description>
-  <lastBuildDate>Fri, 04 Dec 2026 09:05:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:41:23 +0000</lastBuildDate>
   
+<item>
+  <title>🟠 Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls</title>
+  <link>https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html</link>
+  <guid isPermaLink="false">https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html</guid>
+  <pubDate>Fri, 04 Dec 2026 12:01:33 +0000</pubDate>
+  <source>CSO Online</source>
+  <description><![CDATA[<b>Why this matters: Could affect sign-ins, MFA, or Conditional Access — watch for authentication issues.</b><br/><div id="remove_no_follow">
+		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
+					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
+						<div class="article-column__content">
+<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
+
+
+
+<p class="wp-block-paragraph">A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services.</p>
+
+
+
+<p class="wp-block-paragraph">The vulnerability, tracked as <a href="https://nvd.nist.gov/vuln/detail/cve-2026-139281" rel="noopener" target="_blank">CVE-2026-139281</a>, stems from an integer truncation error in the handling of fragmented IPv6 packets, causing the kernel’s Conntrack workflow to misidentify the destination of network traffic.</p>
+
+
+
+<p class="wp-block-paragraph">Red Hat has <a href="https://access.redhat.com/security/cve/cve-2026-139281" rel="noopener" target="_blank">classified</a> the vulnerability as Critical, assigning it a CVSS score of 9.1 out of 10. The attack requires neither authentication nor user interaction, and Red Hat warns that an attacker can exploit it remotely to bypass stateful firewall protections on affected Red Hat Enterprise Linux systems.</p>
+
+
+
+<p class="wp-block-paragraph">The underlying problem is a mismatch between how the kernel tracks IPv6 packet headers during fragment reassembly and how it su…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 6h]]></description>
+</item>
+
+<item>
+  <title>🟠 How CSOs can outrun the vulnerability tsunami</title>
+  <link>https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html</link>
+  <guid isPermaLink="false">https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html</guid>
+  <pubDate>Fri, 04 Dec 2026 10:03:03 +0000</pubDate>
+  <source>CSO Online</source>
+  <description><![CDATA[<b>Why this matters: Hospitality-system impact — consider guest services, PMS/POS, and property operations.</b><br/><div id="remove_no_follow">
+		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
+					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
+						<div class="article-column__content">
+<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
+
+
+
+<p class="wp-block-paragraph">The patching backlog is not a new problem for security teams, but it is growing faster than ever. <a href="https://www.microsoft.com/en-us/security/security-insider/threat-landscape/2026-digital-defense-report">Microsoft’s 2026 Digital Defense Report</a> found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behind this, and the same report found it is also compressing parts of the attack chain.</p>
+
+
+
+<p class="wp-block-paragraph">More flaws and less time to act put a fully patched environment even further out of reach. I’d argue it was never the right goal. With monthly reports running to hundreds of pages, what matters is knowing what to do about each risk today, whether or not a fix is available or practical. AI can help, but only if we use it to find the fastest way to reduce exposure for each vulnerability, rather than to produce another severity ranking.</p>
+
+
+
+<h2 class="wp-block-heading" id="what-ai-has-changed">What AI has changed</h2>
+
+
+
+<p class="wp-block-paragraph">October’s <a href="https://thephp.foundation/blog/2026/10/21/todays-php-security-…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 8h]]></description>
+</item>
+
 <item>
   <title>🟠 What one political campaign’s inbox says about email security</title>
   <link>https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html</link>
@@ -31,7 +89,7 @@
 
 
 
-<p class="wp-block-paragraph">Because the campaign’s DMARC was in monitor-only mode (p=none), nothing in its policy asked providers to block these messages. Most of th…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> &lt;1h]]></description>
+<p class="wp-block-paragraph">Because the campaign’s DMARC was in monitor-only mode (p=none), nothing in its policy asked providers to block these messages. Most of th…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 9h]]></description>
 </item>
 
 <item>
@@ -56,7 +114,7 @@
 
 
 
-<p class="wp-block-paragraph">To address these challenges, I came up with a new architectural suggestion: a <a href="https://www.csoonline.com/article/558995/goodbye-siem-hello-soapa.html">security operations and analytics platform architecture (SOAPA)</a>. I started my SOAPA journey by focusing on the analysts and engineers doing the actual security operations work. How could they collect, move, and process securit…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> &lt;1h]]></description>
+<p class="wp-block-paragraph">To address these challenges, I came up with a new architectural suggestion: a <a href="https://www.csoonline.com/article/558995/goodbye-siem-hello-soapa.html">security operations and analytics platform architecture (SOAPA)</a>. I started my SOAPA journey by focusing on the analysts and engineers doing the actual security operations work. How could they collect, move, and process securit…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 10h]]></description>
 </item>
 
 <item>
@@ -89,7 +147,7 @@
 
 
 
-<p class="wp-block-paragraph">The ongoing campaign began in November, and the target seems to be data theft from OneDrive, SharePoint, and Exchange, <a href="https://www.huntress.com/blog/device-code-phishing-m365-registrations" r…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 6h]]></description>
+<p class="wp-block-paragraph">The ongoing campaign began in November, and the target seems to be data theft from OneDrive, SharePoint, and Exchange, <a href="https://www.huntress.com/blog/device-code-phishing-m365-registrations" r…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 15h]]></description>
 </item>
 
 <item>
@@ -118,7 +176,7 @@
 
 
 
-<p class="wp-block-paragraph">Microsoft said attackers deployed an additional native backdoor on some affected devices, giving them a second access to execute malicious plugins independently…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 20h]]></description>
+<p class="wp-block-paragraph">Microsoft said attackers deployed an additional native backdoor on some affected devices, giving them a second access to execute malicious plugins independently…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -143,7 +201,7 @@
 
 
 
-<p class="wp-block-paragraph">One of the high-severity flaws, tracked as CVE-2026-124827, affects Django’s RasterField, a component used to handle geospatial raster data in applications running on PostGIS. Under certain conditions, attackers could write files to locations of their choosing on the server, po…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 21h]]></description>
+<p class="wp-block-paragraph">One of the high-severity flaws, tracked as CVE-2026-124827, affects Django’s RasterField, a component used to handle geospatial raster data in applications running on PostGIS. Under certain conditions, attackers could write files to locations of their choosing on the server, po…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -172,7 +230,7 @@
 
 
 
-<p class="wp-block-paragraph">The statement added the threat, “alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive i…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 22h]]></description>
+<p class="wp-block-paragraph">The statement added the threat, “alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive i…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -201,7 +259,7 @@
 
 
 
-<p class="wp-block-paragraph">Perplexity <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defende…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 23h]]></description>
+<p class="wp-block-paragraph">Perplexity <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defende…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -239,7 +297,7 @@
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
   <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
   <source>Krebs on Security</source>
-  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
+  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
 </item>
 
 <item>
@@ -268,7 +326,7 @@
 
 
 
-<p class="wp-block-paragraph">Discovered by <a href="https://www.linkedin.com/in/peytonkennedysecurity" rel="noreferrer noopener" target="_blank">Peyton Kennedy</a> of Endor Labs, the vulnerability carries a high-s…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
+<p class="wp-block-paragraph">Discovered by <a href="https://www.linkedin.com/in/peytonkennedysecurity" rel="noreferrer noopener" target="_blank">Peyton Kennedy</a> of Endor Labs, the vulnerability carries a high-s…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
 </item>
 
 <item>
@@ -355,7 +413,7 @@
 
 
 
-<p class="wp-block-paragraph">“React2Keys isn’t just plausible, it happened,” said <a href="https://www.linkedin.com/in/crystal-morin" rel="noreferrer noopener" target="_blank">Crystal Morin</a>, senior cybersecurity strategist at Sysdig.…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
+<p class="wp-block-paragraph">“React2Keys isn’t just plausible, it happened,” said <a href="https://www.linkedin.com/in/crystal-morin" rel="noreferrer noopener" target="_blank">Crystal Morin</a>, senior cybersecurity strategist at Sysdig.…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 3d]]></description>
 </item>
 
 <item>
@@ -384,7 +442,7 @@
 
 
 
-<p class="wp-block-paragraph">Anthropic’s research, however, concerns lattice-based cryptography rather than R…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
+<p class="wp-block-paragraph">Anthropic’s research, however, concerns lattice-based cryptography rather than R…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 3d]]></description>
 </item>
 
 <item>
@@ -409,7 +467,7 @@
 
 
 
-<p class="wp-block-paragraph"> Shareholders go to great lengths to assess risk from many perspectives, with their assessments being reflected in the price they are willing to pay for such risk. Based on the efficient markets hypothesis, such assessments are reflected immediately in equity markets after significant events (such as a cyber breach announcement). Leveraging the co…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
+<p class="wp-block-paragraph"> Shareholders go to great lengths to assess risk from many perspectives, with their assessments being reflected in the price they are willing to pay for such risk. Based on the efficient markets hypothesis, such assessments are reflected immediately in equity markets after significant events (such as a cyber breach announcement). Leveraging the co…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 3d]]></description>
 </item>
 
 <item>
@@ -483,7 +541,7 @@
 
 
 
-<p class="wp-block-paragraph">ARTEX, developed by a Chinese programmer known as Autumn-27, <a href="https://www.csoonline.com/article/4239028/china-linked-hackers-used-agentic-ai-in-attack-on-2250-microsoft-365-tenants.html">has been adopted</a> by multiple threat actors to automate reconnaissanc…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 3d]]></description>
+<p class="wp-block-paragraph">ARTEX, developed by a Chinese programmer known as Autumn-27, <a href="https://www.csoonline.com/article/4239028/china-linked-hackers-used-agentic-ai-in-attack-on-2250-microsoft-365-tenants.html">has been adopted</a> by multiple threat actors to automate reconnaissanc…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 4d]]></description>
 </item>
 
 <item>
@@ -512,60 +570,6 @@
 </item>
 
 <item>
-  <title>🔴 1Password data breach included some customer info, internal source code</title>
-  <link>https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html</link>
-  <guid isPermaLink="false">https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html</guid>
-  <pubDate>Sat, 28 Nov 2026 03:44:01 +0000</pubDate>
-  <source>CSO Online</source>
-  <description><![CDATA[<b>Why this matters: Credential/phishing risk — reinforce MFA and watch for suspicious sign-ins.</b><br/><div id="remove_no_follow">
-		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
-					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
-						<div class="article-column__content">
-<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
-
-
-
-<p class="wp-block-paragraph">1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories.</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://1password.com/blog/update-on-nov-2026-security-incident">The company said</a> it began investigating the incident on November 19, after it detected indications that an employee’s corporate GitHub account had been breached.</p>
-
-
-
-<p class="wp-block-paragraph">The attacker used the account to access source code and push malicious code to backend services, which downloaded what 1Password described as “administrative data” about a subset of users. This included customer names and email addresses, account and user IDs, account creation and last sign-in times, public keys, <a href="https://1password.com/blog/developers-how-we-use-srp-and-you-can-too">Secure Remote Password</a> protocol parameters, and “other non-secret account metadata relative to our internal architecture.”</p>
-
-
-
-<p class="wp-block-paragraph">Tokens used in some emailed links to customers inviting them to accept provisioning invitations or account recovery were a…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 6d]]></description>
-</item>
-
-<item>
-  <title>🟠 Flaw in Linux NFS file sharing exposes servers to remote takeover</title>
-  <link>https://www.csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html</link>
-  <guid isPermaLink="false">https://www.csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html</guid>
-  <pubDate>Fri, 27 Nov 2026 20:43:35 +0000</pubDate>
-  <source>CSO Online</source>
-  <description><![CDATA[<b>Why this matters: Compliance/regulatory signal — determine applicability and required action.</b><br/><div id="remove_no_follow">
-		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
-					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
-						<div class="article-column__content">
-<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
-
-
-
-<p class="wp-block-paragraph">Researchers have found a critical flaw in the Linux kernel’s NFS file-sharing server that lets unauthenticated attackers obtain a root shell on affected systems. The flaw remained undetected in the kernel for 12 years, until two researchers, one using an AI agent, discovered it independently.</p>
-
-
-
-<p class="wp-block-paragraph">NFS is typically used inside local networks, including in container networks in Kubernetes clusters and on build servers in development environments. However, it is also enabled on many embedded devices and in network-attached storage (NAS) devices which might be running older kernel versions and can only be patched with firmware updates.</p>
-
-
-
-<p class="wp-block-paragraph">Tracked as <a href="https://nvd.nist.gov/vuln/detail/cve-2026-99362" rel="noreferrer noopener" target="_blank">CVE-2026-99362</a> and dubbed NFS2ROOT, the flaw affects systems running the NFSv4.1 or NFSv4.2 versions of the Network File System protocol, the default in many Linux distributions. The vulnerability allows anyone who can reach a server’s port 2049 to corrupt the memory of the <em>nfsd</em> process, the kernel component that serves NFS requests. It is ra…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 6d]]></description>
-</item>
-
-<item>
   <title>🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud</title>
   <link>https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/</link>
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/</guid>
@@ -589,7 +593,7 @@
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/</guid>
   <pubDate>Wed, 11 Nov 2026 18:06:01 +0000</pubDate>
   <source>Krebs on Security</source>
-  <description><![CDATA[<b>Why this matters: Elevated ransomware risk — validate backups, endpoint protection, and recovery readiness.</b><br/>The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 22d]]></description>
+  <description><![CDATA[<b>Why this matters: Elevated ransomware risk — validate backups, endpoint protection, and recovery readiness.</b><br/>The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 23d]]></description>
 </item>
 
 <item>
