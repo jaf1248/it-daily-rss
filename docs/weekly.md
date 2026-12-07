@@ -1,25 +1,35 @@
 # IT Weekly Intelligence Briefing
-**Period:** November 29 – December 06, 2026  
-**Generated:** 2026-12-06 18:30 UTC  
+**Period:** November 30 – December 07, 2026  
+**Generated:** 2026-12-07 00:55 UTC  
 **Items reviewed:** 120  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Monash IVF data breach exposes fertility, patient data_  
+   _Liberty Mutual investigates data breach after hackers email customers_  
    Source: BleepingComputer  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Mixpanel discloses new security breach impacting customers_  
+   _Principal Financial Group hit by cyberattack, takes systems offline_  
    Source: BleepingComputer  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _GL.iNet admits using reverse shells on routers during breach response_  
+   _Monash IVF data breach exposes fertility, patient data_  
    Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 06  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 06  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 06  
@@ -40,16 +50,6 @@
 **Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 04  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 04  
-**Why it matters:** General awareness item.  
-**Recommended action:** Apply emergency patch or mitigation now; check vendor advisory for workarounds.  
-
-### [UK Advances Targeted Ransomware Payment Ban](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 04  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
 
 ---
 
@@ -83,12 +83,12 @@
 
 ## 🔵 FYI — General Awareness
 
+- [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) — BleepingComputer
+- [Wireshark 5.0.0 Released, (Sun, Dec 6th)](https://isc.sans.edu/diary/rss/33578) — SANS Internet Storm Center
 - [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) — BleepingComputer
 - [British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/) — SecurityWeek
 - [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) — The Hacker News
 - [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html) — The Hacker News
-- [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/) — BleepingComputer
-- [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) — The Hacker News
 
 ---
 
