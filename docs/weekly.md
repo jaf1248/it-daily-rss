@@ -1,25 +1,30 @@
 # IT Weekly Intelligence Briefing
 **Period:** November 30 – December 07, 2026  
-**Generated:** 2026-12-07 21:55 UTC  
+**Generated:** 2026-12-07 23:33 UTC  
 **Items reviewed:** 124  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _HashiCorp GitHub breach exposes keys used to publish software_  
+   _Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach_  
    Source: BleepingComputer  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets_  
-   Source: The Hacker News  
+   _HashiCorp GitHub breach exposes keys used to publish software_  
+   Source: BleepingComputer  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _DoorDash hack allegedly exposed 274 million email addresses_  
-   Source: BleepingComputer  
+   _AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets_  
+   Source: The Hacker News  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 07  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 07  
@@ -43,11 +48,6 @@
 
 ### [NRG Energy discloses data breach exposing customer information](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 07  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 06  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
@@ -83,12 +83,12 @@
 
 ## 🔵 FYI — General Awareness
 
+- [Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/) — BleepingComputer
 - [Shoulders I Have Stood Upon, (Mon, Dec 7th)](https://isc.sans.edu/diary/rss/33584) — SANS Internet Storm Center
 - [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) — BleepingComputer
 - [One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)](https://isc.sans.edu/diary/rss/33582) — SANS Internet Storm Center
 - [Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/) — BleepingComputer
 - [Method Security Hits $1.4 Billion Valuation With $140 Million Series B](https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/) — SecurityWeek
-- [The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html) — The Hacker News
 
 ---
 
