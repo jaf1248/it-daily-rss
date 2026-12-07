@@ -1,7 +1,7 @@
 # IT Weekly Intelligence Briefing
 **Period:** November 30 – December 07, 2026  
-**Generated:** 2026-12-07 00:55 UTC  
-**Items reviewed:** 120  
+**Generated:** 2026-12-07 09:25 UTC  
+**Items reviewed:** 124  
 
 ## ⚡ Top Actions This Week
 
@@ -55,41 +55,41 @@
 
 ## 🟠 Important — Review This Week
 
-- [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)  
-  **BleepingComputer** · Dec 06 · _General awareness item._  
+- [CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684)  
+  **Microsoft Security Response Center** · Dec 07 · _General awareness item._  
 
-- [Chromium CVE-2026-91745: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517)  
+  **Microsoft Security Response Center** · Dec 07 · _General awareness item._  
 
-- [Chromium CVE-2026-91728: Integer overflow](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487)  
+  **Microsoft Security Response Center** · Dec 07 · _General awareness item._  
 
-- [Chromium CVE-2026-87625: Use after free in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464)  
+  **Microsoft Security Response Center** · Dec 07 · _General awareness item._  
 
-- [Chromium CVE-2026-87612: Type confusion in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [Microsoft warns of Exchange Server zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)  
+  **BleepingComputer** · Dec 07 · _Potential email disruption for users._  
 
-- [Chromium CVE-2026-87601: Race condition in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)  
+  **The Hacker News** · Dec 07 · _General awareness item._  
 
-- [Chromium CVE-2026-87587: Use after free in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [Microsoft Warns of Exploited Exchange Zero-Day](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/)  
+  **SecurityWeek** · Dec 07 · _Potential email disruption for users._  
 
-- [Chromium CVE-2026-87536: Use after free in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536)  
-  **Microsoft Security Response Center** · Dec 06 · _General awareness item._  
+- [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)  
+  **The Hacker News** · Dec 07 · _Potential email disruption for users._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
+- [ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)](https://isc.sans.edu/diary/rss/33580) — SANS Internet Storm Center
 - [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) — BleepingComputer
 - [Wireshark 5.0.0 Released, (Sun, Dec 6th)](https://isc.sans.edu/diary/rss/33578) — SANS Internet Storm Center
 - [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) — BleepingComputer
 - [British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/) — SecurityWeek
 - [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) — The Hacker News
-- [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 15 critical · 49 important · 56 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 12 critical · 58 important · 54 FYI_
