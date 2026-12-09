@@ -1,95 +1,95 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 02 – December 09, 2026  
-**Generated:** 2026-12-09 06:23 UTC  
+**Generated:** 2026-12-09 22:01 UTC  
 **Items reviewed:** 151  
 
 ## ⚡ Top Actions This Week
 
-1. **Audit third-party software dependencies and review vendor access.**  
-   _ExtendThemes supply chain attack creates rogue WordPress admins_  
+1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Bare metal host Latitude.sh breach led to customer server hacks_  
    Source: BleepingComputer  
 
-2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Nestlé investigates cyberattack claimed by two hacking groups_  
-   Source: BleepingComputer  
+2. **Prioritize patching of affected systems; check for internet-exposed attack surface.**  
+   _NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)_  
+   Source: SANS Internet Storm Center  
 
-3. **Apply emergency patch or mitigation now; check vendor advisory for workarounds.**  
-   _CISA orders feds to mitigate exploited Exchange flaw by Thursday_  
-   Source: BleepingComputer  
+3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Australia Post Data Breach Impacts 5.3 Million People_  
+   Source: SecurityWeek  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [ExtendThemes supply chain attack creates rogue WordPress admins](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 08  
+### [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 09  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33592)
+**Source:** SANS Internet Storm Center &nbsp;·&nbsp; **Date:** Dec 09  
+**Why it matters:** General awareness item.  
+**Recommended action:** Prioritize patching of affected systems; check for internet-exposed attack surface.  
+
+### [Australia Post Data Breach Impacts 5.3 Million People](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 09  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Chrome, Firefox Updates Patch 387 Vulnerabilities](https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 09  
+**Why it matters:** General awareness item.  
+**Recommended action:** Review and assess impact on your environment.  
+
+### [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 09  
 **Why it matters:** Third-party/software supply chain integrity risk.  
 **Recommended action:** Audit third-party software dependencies and review vendor access.  
 
-### [Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 08  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [CISA orders feds to mitigate exploited Exchange flaw by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 08  
-**Why it matters:** Potential email disruption for users.  
-**Recommended action:** Apply emergency patch or mitigation now; check vendor advisory for workarounds.  
-
-### [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 08  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 08  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 07  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+### [Emperador ransomware uses new SystemKiller tool to disable security](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 09  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
 
 ---
 
 ## 🟠 Important — Review This Week
 
-- [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)  
-  **Krebs on Security** · Dec 09 · _Potential email disruption for users._  
+- [CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215)  
+  **Microsoft Security Response Center** · Dec 09 · _General awareness item._  
 
-- [Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)](https://isc.sans.edu/diary/rss/33588)  
-  **SANS Internet Storm Center** · Dec 08 · _General awareness item._  
+- [CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)  
+  **Microsoft Security Response Center** · Dec 09 · _General awareness item._  
 
-- [AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)  
-  **BleepingComputer** · Dec 08 · _General awareness item._  
+- [CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558)  
+  **Microsoft Security Response Center** · Dec 09 · _General awareness item._  
 
-- [Microsoft releases Windows 10 KB5134642 extended security update](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/)  
-  **BleepingComputer** · Dec 08 · _General awareness item._  
+- [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)  
+  **BleepingComputer** · Dec 09 · _General awareness item._  
 
-- [Texas Workforce Commission down for days amid account hijack reports](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)  
-  **BleepingComputer** · Dec 08 · _Service continuity risk to users._  
+- [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)  
+  **The Hacker News** · Dec 09 · _General awareness item._  
 
-- [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)  
-  **BleepingComputer** · Dec 08 · _General awareness item._  
+- [ICS Patch Tuesday: Siemens, Schneider Close Out the Year](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)  
+  **SecurityWeek** · Dec 09 · _General awareness item._  
 
-- [Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/)  
-  **SecurityWeek** · Dec 08 · _Potential email disruption for users._  
+- [Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident](https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/)  
+  **SecurityWeek** · Dec 09 · _Budget and licensing exposure._  
 
-- [Windows 11 KB5135566 & KB5131087 cumulative updates released](https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/)  
-  **BleepingComputer** · Dec 08 · _General awareness item._  
+- [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)  
+  **The Hacker News** · Dec 09 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography](https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html) — The Hacker News
-- [ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33590) — SANS Internet Storm Center
-- [Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/) — BleepingComputer
-- [AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/) — BleepingComputer
-- [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/) — Microsoft Security Blog
-- [New macOS malware hides remote access behind virtual display](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/) — BleepingComputer
+- [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) — BleepingComputer
+- [Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33594) — SANS Internet Storm Center
+- [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html) — The Hacker News
+- [What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/) — BleepingComputer
+- [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html) — The Hacker News
+- [Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/) — SecurityWeek
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 10 critical · 92 important · 49 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 10 critical · 96 important · 45 FYI_
