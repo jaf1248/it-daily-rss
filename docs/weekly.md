@@ -1,95 +1,95 @@
 # IT Weekly Intelligence Briefing
-**Period:** December 07 – December 14, 2026  
-**Generated:** 2026-12-14 08:29 UTC  
-**Items reviewed:** 152  
+**Period:** December 08 – December 15, 2026  
+**Generated:** 2026-12-15 05:10 UTC  
+**Items reviewed:** 154  
 
 ## ⚡ Top Actions This Week
 
-1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _EVE Online data breach exposes players' real-world identities_  
-   Source: BleepingComputer  
+1. **Audit third-party software dependencies and review vendor access.**  
+   _Agentic offensive framework used in software supply chain attack affecting hundreds_  
+   Source: Microsoft Security Blog  
 
-2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline_  
+2. **Validate backups, confirm EDR coverage, and brief incident response team.**  
+   _Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown_  
    Source: The Hacker News  
 
-3. **Elevate monitoring posture; brief security team on threat actor TTPs.**  
-   _Beyond patching: Protecting your business against AI-enabled attacks like ARTEX_  
-   Source: Microsoft Security Blog  
+3. **Validate backups, confirm EDR coverage, and brief incident response team.**  
+   _Akira ransomware disrupted in global takedown of 300 servers, domains_  
+   Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 12  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+### [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
+**Source:** Microsoft Security Blog &nbsp;·&nbsp; **Date:** Dec 14  
+**Why it matters:** Third-party/software supply chain integrity risk.  
+**Recommended action:** Audit third-party software dependencies and review vendor access.  
 
-### [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 12  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
-**Source:** Microsoft Security Blog &nbsp;·&nbsp; **Date:** Dec 12  
-**Why it matters:** Advanced persistent threat activity detected.  
-**Recommended action:** Elevate monitoring posture; brief security team on threat actor TTPs.  
-
-### [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 11  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 11  
+### [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 14  
 **Why it matters:** Elevated ransomware risk across the sector.  
 **Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
 
-### [The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33604)
-**Source:** SANS Internet Storm Center &nbsp;·&nbsp; **Date:** Dec 11  
-**Why it matters:** General awareness item.  
-**Recommended action:** Apply emergency patch or mitigation now; check vendor advisory for workarounds.  
+### [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 14  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
+
+### [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 14  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
+
+### [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 14  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
+
+### [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 14  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ---
 
 ## 🟠 Important — Review This Week
 
+- [11 Azure VM modules for IT pros: monitoring, rightsizing, patching and recovery](https://techcommunity.microsoft.com/t5/itops-talk-blog/11-azure-vm-modules-for-it-pros-monitoring-rightsizing-patching/ba-p/4582100)  
+  **Microsoft Tech Community IT Ops** · Dec 14 · _Service continuity risk to users._  
+
+- [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)  
+  **BleepingComputer** · Dec 14 · _General awareness item._  
+
 - [CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519)  
-  **Microsoft Security Response Center** · Dec 12 · _General awareness item._  
+  **Microsoft Security Response Center** · Dec 14 · _General awareness item._  
 
-- [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)  
-  **The Hacker News** · Dec 12 · _General awareness item._  
+- [CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134)  
+  **Microsoft Security Response Center** · Dec 14 · _General awareness item._  
 
-- [Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)  
-  **Microsoft Security Blog** · Dec 11 · _General awareness item._  
+- [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)  
+  **The Hacker News** · Dec 14 · _General awareness item._  
 
-- [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)  
-  **BleepingComputer** · Dec 11 · _Service continuity risk to users._  
+- [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)  
+  **SecurityWeek** · Dec 14 · _General awareness item._  
 
-- [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)  
-  **BleepingComputer** · Dec 11 · _General awareness item._  
+- [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)  
+  **SecurityWeek** · Dec 14 · _General awareness item._  
 
-- [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)  
-  **BleepingComputer** · Dec 11 · _General awareness item._  
-
-- [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)  
-  **The Hacker News** · Dec 11 · _General awareness item._  
-
-- [CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187)  
-  **Microsoft Security Response Center** · Dec 11 · _General awareness item._  
+- [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)  
+  **The Hacker News** · Dec 14 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)](https://isc.sans.edu/diary/rss/33622) — SANS Internet Storm Center
-- [ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)](https://isc.sans.edu/diary/rss/33620) — SANS Internet Storm Center
-- [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/) — BleepingComputer
-- [ArtexPot: Defensive Deception, (Sun, Dec 13th)](https://isc.sans.edu/diary/rss/33618) — SANS Internet Storm Center
-- [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) — The Hacker News
-- [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/) — BleepingComputer
+- [ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)](https://isc.sans.edu/diary/rss/33624) — SANS Internet Storm Center
+- [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/) — BleepingComputer
+- [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/) — BleepingComputer
+- [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) — The Hacker News
+- [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/) — BleepingComputer
+- [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 17 critical · 95 important · 40 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 23 critical · 92 important · 39 FYI_
