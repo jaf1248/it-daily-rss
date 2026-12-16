@@ -1,95 +1,95 @@
 # IT Weekly Intelligence Briefing
-**Period:** December 08 – December 15, 2026  
-**Generated:** 2026-12-15 06:04 UTC  
-**Items reviewed:** 153  
+**Period:** December 09 – December 16, 2026  
+**Generated:** 2026-12-16 02:47 UTC  
+**Items reviewed:** 154  
 
 ## ⚡ Top Actions This Week
 
-1. **Audit third-party software dependencies and review vendor access.**  
-   _Agentic offensive framework used in software supply chain attack affecting hundreds_  
-   Source: Microsoft Security Blog  
+1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Hackers breach Redsys payment gateway, 500,000 credit cards exposed_  
+   Source: BleepingComputer  
 
-2. **Validate backups, confirm EDR coverage, and brief incident response team.**  
-   _Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown_  
+2. **Audit third-party software dependencies and review vendor access.**  
+   _Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs_  
    Source: The Hacker News  
 
-3. **Validate backups, confirm EDR coverage, and brief incident response team.**  
-   _Akira ransomware disrupted in global takedown of 300 servers, domains_  
+3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Trend Micro discloses data breach after NemesIIS attacks_  
    Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
-**Source:** Microsoft Security Blog &nbsp;·&nbsp; **Date:** Dec 14  
+### [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 15  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 15  
 **Why it matters:** Third-party/software supply chain integrity risk.  
 **Recommended action:** Audit third-party software dependencies and review vendor access.  
 
-### [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 14  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
-
-### [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 14  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
-
-### [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 14  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
-
-### [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 14  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
-
-### [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 14  
+### [Trend Micro discloses data breach after NemesIIS attacks](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 15  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 15  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations](https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 15  
+**Why it matters:** Third-party/software supply chain integrity risk.  
+**Recommended action:** Audit third-party software dependencies and review vendor access.  
+
+### [Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested](https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 15  
+**Why it matters:** Elevated ransomware risk across the sector.  
+**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
 
 ---
 
 ## 🟠 Important — Review This Week
 
-- [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)  
-  **BleepingComputer** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-148062: Missing authorization](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519)  
-  **Microsoft Security Response Center** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141875: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134)  
-  **Microsoft Security Response Center** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141830: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)  
-  **The Hacker News** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)  
-  **SecurityWeek** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141765: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)  
-  **SecurityWeek** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141752: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)  
-  **The Hacker News** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141724: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
-- [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)  
-  **BleepingComputer** · Dec 14 · _General awareness item._  
+- [Chromium CVE-2026-141717: Use after free](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717)  
+  **Microsoft Security Response Center** · Dec 16 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)](https://isc.sans.edu/diary/rss/33624) — SANS Internet Storm Center
-- [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/) — BleepingComputer
-- [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/) — BleepingComputer
-- [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) — The Hacker News
-- [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/) — BleepingComputer
-- [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html) — The Hacker News
+- [Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)](https://isc.sans.edu/diary/rss/33628) — SANS Internet Storm Center
+- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/) — BleepingComputer
+- [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) — Microsoft Security Blog
+- [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/) — SecurityWeek
+- [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/) — SecurityWeek
+- [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/) — BleepingComputer
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 23 critical · 91 important · 39 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 22 critical · 90 important · 42 FYI_
