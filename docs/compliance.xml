@@ -3,8 +3,99 @@
 <channel>
   <title>Joe — Compliance &amp; Regulatory</title>
   <description>NIST, privacy, cybersecurity compliance, PCI DSS, and IT governance updates.</description>
-  <lastBuildDate>Wed, 16 Dec 2026 13:57:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 22:04:12 +0000</lastBuildDate>
   
+<item>
+  <title>🔴 Oracle patches a 9.8 severity authentication hole in Oracle Database Server</title>
+  <link>https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html</link>
+  <guid isPermaLink="false">https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html</guid>
+  <pubDate>Wed, 16 Dec 2026 20:43:18 +0000</pubDate>
+  <source>CSO Online</source>
+  <description><![CDATA[<b>Why this matters: Credential/phishing risk — reinforce MFA and watch for suspicious sign-ins.</b><br/><div id="remove_no_follow">
+		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
+					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
+						<div class="article-column__content">
+<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
+
+
+
+<p class="wp-block-paragraph">Oracle on Tuesday patched a 9.8 severity authentication hole that would allow an attacker to perform remote code execution (RCE) without using any credentials, which has apparently existed within the default configuration of Oracle Database since 2002.</p>
+
+
+
+<p class="wp-block-paragraph">Oracle said the flaw, dubbed Oracle24Shell, was reported to them on October 28 by a security researcher from Xint, via Trend Micro’s Zero Day Initiative.</p>
+
+
+
+<p class="wp-block-paragraph">Xint said that the vulnerability occurs in the authentication handling in Oracle XML DB (XDB), a component of Oracle Database. </p>
+
+
+
+<p class="wp-block-paragraph">“An unauthenticated remote user who sends a malformed Authorization header triggers an out-of-bounds write … this can be used to run commands as the Oracle operating-system account without any database account or password,” Xint wrote in <a href="https://xint.io/blog/oracle24shell-remote-code-execution" rel="noopener" target="_blank">a post describing the hole</a>. “That such a serious vulnerability went undiscovered for 24 years is likely because the flaw lived in XDB’s HTTP Authorization parser rather than Oracle Database’s…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1h]]></description>
+</item>
+
+<item>
+  <title>🔴 OpenAI demonstrates AI technique that adapts exploits during execution</title>
+  <link>https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html</link>
+  <guid isPermaLink="false">https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html</guid>
+  <pubDate>Wed, 16 Dec 2026 17:32:44 +0000</pubDate>
+  <source>CSO Online</source>
+  <description><![CDATA[<b>Why this matters: Remote-code-execution risk — assess exposure and patch or mitigate quickly.</b><br/><div id="remove_no_follow">
+		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
+					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
+						<div class="article-column__content">
+<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
+
+
+
+<p class="wp-block-paragraph">OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target.</p>
+
+
+
+<p class="wp-block-paragraph">The company calls the method dynamic weird machine programming.</p>
+
+
+
+<p class="wp-block-paragraph">“Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI,” OpenAI <a href="https://openai.com/index/dynamic-weird-machine-programming/" rel="noopener" target="_blank">said</a> in a blog post by Dave Aitel, a member of its technical staff, describing the approach.</p>
+
+
+
+<p class="wp-block-paragraph">Aitel said the technique allows a model to customize its payload and exploitation methods on a live target, by, for example, taking different actions based on disclosed heap memory contents.</p>
+
+
+
+<p class="wp-block-paragraph">OpenAI tested the approach against an NGINX HTTP/2 vulnerability using GPT-6 Cyber. The company said the model achieved code execution in every trial under conditions where a conventional exploit consistently failed.</p>
+
+
+
+<h2 class="wp-block-he…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 4h]]></description>
+</item>
+
+<item>
+  <title>🔴 Bex attackers abuse GitHub Actions logs to steal cloud secrets</title>
+  <link>https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html</link>
+  <guid isPermaLink="false">https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html</guid>
+  <pubDate>Wed, 16 Dec 2026 14:14:48 +0000</pubDate>
+  <source>CSO Online</source>
+  <description><![CDATA[<b>Why this matters: Credential/phishing risk — reinforce MFA and watch for suspicious sign-ins.</b><br/><div id="remove_no_follow">
+		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
+					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
+						<div class="article-column__content">
+<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
+
+
+
+<p class="wp-block-paragraph">An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s <a href="https://www.csoonline.com/article/4241625/gheist-turns-github-actions-into-a-secret-extraction-service.html">GitHub Actions</a> workflows and abusing its publicly accessible build logs to leak sensitive information.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/bex-co/bex">Bex</a> is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyond its user base.</p>
+
+
+
+<p class="wp-block-paragraph">“On December 15, 2026, malicious commits were pushed directly to the main branch of <em>bex-co/bex</em>; no package or dependency was involved,” StepSecurity researcher Rohan Prabhu wrote in a blog <a href="https://www.stepsecurity.io/blog/bex-co-bex-compromise">post</a>, adding that the attack ran in three stages over…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 7h]]></description>
+</item>
+
 <item>
   <title>🔴 AI swarms are here. What security teams should know.</title>
   <link>https://www.csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html</link>
@@ -31,7 +122,7 @@
 
 
 
-<p class="wp-block-paragraph">During a workshop at the <a href="https://www.sans.org/go/ai-cybersecurity-summit">SANS Institute AI Cybersecurity Summit</a> in November, Joshua Wright, senior technical director at Counter Hack, called the emergence of AI swarms a landmark development. AI swarms, he said, consti…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 5h]]></description>
+<p class="wp-block-paragraph">During a workshop at the <a href="https://www.sans.org/go/ai-cybersecurity-summit">SANS Institute AI Cybersecurity Summit</a> in November, Joshua Wright, senior technical director at Counter Hack, called the emergence of AI swarms a landmark development. AI swarms, he said, consti…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 13h]]></description>
 </item>
 
 <item>
@@ -40,7 +131,7 @@
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
   <pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
   <source>Krebs on Security</source>
-  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel "zero-day" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 10h]]></description>
+  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel "zero-day" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 19h]]></description>
 </item>
 
 <item>
@@ -77,7 +168,7 @@
 
 
 
-<p class="wp-block-paragraph">AitM…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 11h]]></description>
+<p class="wp-block-paragraph">AitM…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> FYI &nbsp;|&nbsp; <b>Age:</b> 20h]]></description>
 </item>
 
 <item>
@@ -102,7 +193,7 @@
 
 
 
-<p class="wp-block-paragraph">SerDia runs on Windows devices that technicians use to diagnose DEUTZ engines, which power machinery used in…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 13h]]></description>
+<p class="wp-block-paragraph">SerDia runs on Windows devices that technicians use to diagnose DEUTZ engines, which power machinery used in…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 21h]]></description>
 </item>
 
 <item>
@@ -127,7 +218,7 @@
 
 
 
-<p class="wp-block-paragraph">But consultants said this crackdown will likely at best deliver a very brief pause in ransomware activity, especially given that no members of Akira itself were arrested, only an employee of a service provider. However, there is a historical pattern that these large crackdowns do slowly reduce the monetary value of ransoms over time.</p>…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 17h]]></description>
+<p class="wp-block-paragraph">But consultants said this crackdown will likely at best deliver a very brief pause in ransomware activity, especially given that no members of Akira itself were arrested, only an employee of a service provider. However, there is a historical pattern that these large crackdowns do slowly reduce the monetary value of ransoms over time.</p>…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -152,7 +243,7 @@
 
 
 
-<p class="wp-block-paragraph">“Going from initial exploitation to ransomware execution in just 57 seconds is a stark reminder that our traditional approach to cybersecurity is no longer sufficient,” said <a href="https://www.linkedin.com/in/louiseichenbaum/" rel="noopener"…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 18h]]></description>
+<p class="wp-block-paragraph">“Going from initial exploitation to ransomware execution in just 57 seconds is a stark reminder that our traditional approach to cybersecurity is no longer sufficient,” said <a href="https://www.linkedin.com/in/louiseichenbaum/" rel="noopener"…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -189,7 +280,7 @@
 
 
 
-<p class="wp-block-paragraph">Khlaaf argued that these controls were inadequate by themselves. <a href="https://www.csoonline.com/article/4218440/securing-ai-agents-key-controls-and-best-pra…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 19h]]></description>
+<p class="wp-block-paragraph">Khlaaf argued that these controls were inadequate by themselves. <a href="https://www.csoonline.com/article/4218440/securing-ai-agents-key-controls-and-best-pra…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -218,7 +309,7 @@
 
 
 
-<p class="wp-block-paragra…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 19h]]></description>
+<p class="wp-block-paragra…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
 </item>
 
 <item>
@@ -509,97 +600,6 @@
 </item>
 
 <item>
-  <title>🔴 The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them</title>
-  <link>https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html</link>
-  <guid isPermaLink="false">https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html</guid>
-  <pubDate>Fri, 11 Dec 2026 11:54:49 +0000</pubDate>
-  <source>CSO Online</source>
-  <description><![CDATA[<b>Why this matters: Service impact is possible — verify vendor status before troubleshooting internally.</b><br/><div id="remove_no_follow">
-		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
-					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
-						<div class="article-column__content">
-<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
-
-
-
-<p class="wp-block-paragraph">A growing mismatch between vulnerability disclosure programs and cybercrime laws is creating new risks for enterprises, security researchers and regulators worldwide.</p>
-
-
-
-<p class="wp-block-paragraph">The issue came into focus in August after a disagreement between India’s Computer Emergency Response Team (CERT-In) and a 19-year-old security researcher over the disclosure of software vulnerabilities.</p>
-
-
-
-<p class="wp-block-paragraph">CERT-In <a href="https://www.hindustantimes.com/india-news/certin-asks-teen-researcher-to-hold-off-public-vulnerability-disclosures-101788028620326.html" rel="noopener" target="_blank">asked</a> researcher Nisarga Adhikary to delay public disclosure of vulnerabilities he had reported while affected organizations worked on fixes. Adhikary later claimed that he had reported more than 200 vulnerabilities to the agency since February 2026 but that fewer than 1% had been addressed, arguing that public disclosure was sometimes necessary to prompt remediation.</p>
-
-
-
-<p class="wp-block-paragraph">While the dispute is specific to India, the underlying challenge is global. Organizations increasingly rely on independent researchers,…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
-</item>
-
-<item>
-  <title>🔴 Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls</title>
-  <link>https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html</link>
-  <guid isPermaLink="false">https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html</guid>
-  <pubDate>Fri, 11 Dec 2026 11:21:09 +0000</pubDate>
-  <source>CSO Online</source>
-  <description><![CDATA[<b>Why this matters: Could affect sign-ins, MFA, or Conditional Access — watch for authentication issues.</b><br/><div id="remove_no_follow">
-		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
-					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
-						<div class="article-column__content">
-<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
-
-
-
-<p class="wp-block-paragraph">Palo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services.</p>
-
-
-
-<p class="wp-block-paragraph">Tracked as <a href="https://security.paloaltonetworks.com/CVE-2026-0342" rel="noopener" target="_blank">CVE-2026-0342</a>, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of cryptographic signatures in the software’s Security Assertion Markup Language (<a href="https://www.csoonline.com/article/4105030/saml-authentication-broken-almost-beyond-repair.html" target="_blank">SAML</a>) authentication failure.</p>
-
-
-
-<p class="wp-block-paragraph">The flaw allows unauthenticated attackers to send specially crafted SAML responses to vulnerable devices, causing firewalls to send unauthorized requests to internal services. Repeated attempts can force an affected firewall to reboot and enter maintenance mode, potentially disrupting network operations.</p>
-
-
-
-<p class="wp-block-paragraph">The vulnerability affects PA-Series and VM-Series firewalls, as well as virtual and M-Series Panorama appliances, but only when a…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
-</item>
-
-<item>
-  <title>🔴 Unpatched orjson flaws expose Python apps to code execution and forged tokens</title>
-  <link>https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html</link>
-  <guid isPermaLink="false">https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html</guid>
-  <pubDate>Fri, 11 Dec 2026 10:39:54 +0000</pubDate>
-  <source>CSO Online</source>
-  <description><![CDATA[<b>Why this matters: Remote-code-execution risk — assess exposure and patch or mitigate quickly.</b><br/><div id="remove_no_follow">
-		<div class="grid grid--cols-10@md grid--cols-8@lg article-column ">
-					  <div class="col-12 col-10@md col-6@lg col-start-3@lg">
-						<div class="article-column__content">
-<section class="wp-block-bigbite-multi-title"><div class="container"></div></section>
-
-
-
-<p class="wp-block-paragraph">Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday.</p>
-
-
-
-<p class="wp-block-paragraph">“We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day,” Alexis Challande and William Tan of Trail of Bits and Predrag Gruevski of OpenAI wrote in a <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/" rel="noopener" target="_blank">blog post</a>.</p>
-
-
-
-<p class="wp-block-paragraph">The researchers went public after more than four months of failed attempts to get the library’s maintainer to fix the flaws.</p>
-
-
-
-<p class="wp-block-paragraph">“There is no patched upstream release of orjson,” the researchers wrote.</p>
-
-
-
-<p class="wp-block-paragraph">Every release from at least version 3.10.6, issued in July 2024, through the current 3.13.0 is affected, and the post warned against downgrading as a workaround…<br/><br/><b>Source:</b> CSO Online &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
-</item>
-
-<item>
   <title>🟠 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
   <link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</guid>
@@ -614,7 +614,7 @@
   <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
   <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
   <source>Krebs on Security</source>
-  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 13d]]></description>
+  <description><![CDATA[<b>Why this matters: Potential data exposure — review monitoring and incident-response readiness.</b><br/>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.<br/><br/><b>Source:</b> Krebs on Security &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 14d]]></description>
 </item>
 
 <item>
