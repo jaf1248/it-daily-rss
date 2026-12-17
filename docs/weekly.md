@@ -1,25 +1,35 @@
 # IT Weekly Intelligence Briefing
-**Period:** December 09 – December 16, 2026  
-**Generated:** 2026-12-16 22:04 UTC  
-**Items reviewed:** 145  
+**Period:** December 10 – December 17, 2026  
+**Generated:** 2026-12-17 03:00 UTC  
+**Items reviewed:** 155  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _US Justice Department confirms cyberattack amid AI hacking wave_  
+   Source: BleepingComputer  
+
+2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Luxury watchmaker OMEGA discloses data breach impacting customers_  
+   Source: BleepingComputer  
+
+3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
    _Hostelworld data breach exposes guest bookings, contact details_  
    Source: BleepingComputer  
-
-2. **Prioritize patching of affected systems; check for internet-exposed attack surface.**  
-   _Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks_  
-   Source: BleepingComputer  
-
-3. **Prioritize patching of affected systems; check for internet-exposed attack surface.**  
-   _Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls_  
-   Source: The Hacker News  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 17  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 16  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 16  
@@ -38,16 +48,6 @@
 
 ### [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
 **Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 16  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 16  
-**Why it matters:** Elevated ransomware risk across the sector.  
-**Recommended action:** Validate backups, confirm EDR coverage, and brief incident response team.  
-
-### [Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 16  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
@@ -83,13 +83,13 @@
 
 ## 🔵 FYI — General Awareness
 
+- [ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33634) — SANS Internet Storm Center
 - [Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) — The Hacker News
 - [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/) — BleepingComputer
+- [Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)](https://isc.sans.edu/diary/rss/33632) — SANS Internet Storm Center
 - [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/) — BleepingComputer
 - [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html) — The Hacker News
-- [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/) — BleepingComputer
-- [$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/) — SecurityWeek
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 19 critical · 91 important · 35 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 20 critical · 92 important · 43 FYI_
