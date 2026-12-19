@@ -1,25 +1,30 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 12 – December 19, 2026  
-**Generated:** 2026-12-19 13:50 UTC  
+**Generated:** 2026-12-19 18:04 UTC  
 **Items reviewed:** 153  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Quest Diagnostics breach exposes health data of 2.45 million patients_  
+   _Konami breach impacts up to 2.24 million accounts dating back to 2003_  
    Source: BleepingComputer  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft_  
-   Source: SecurityWeek  
+   _Quest Diagnostics breach exposes health data of 2.45 million patients_  
+   Source: BleepingComputer  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Fake Job Interview Led to 1Password Data Breach_  
+   _In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft_  
    Source: SecurityWeek  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 19  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 18  
@@ -43,11 +48,6 @@
 
 ### [1Password links November security breach to fake job interview](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 18  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 17  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
@@ -83,12 +83,12 @@
 
 ## 🔵 FYI — General Awareness
 
+- [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) — BleepingComputer
 - [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) — SecurityWeek
 - [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) — The Hacker News
 - [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) — The Hacker News
 - [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) — The Hacker News
 - [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) — BleepingComputer
-- [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/) — BleepingComputer
 
 ---
 
