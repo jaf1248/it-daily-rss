@@ -1,6 +1,6 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 12 – December 19, 2026  
-**Generated:** 2026-12-19 07:26 UTC  
+**Generated:** 2026-12-19 13:50 UTC  
 **Items reviewed:** 153  
 
 ## ⚡ Top Actions This Week
@@ -55,6 +55,9 @@
 
 ## 🟠 Important — Review This Week
 
+- [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)  
+  **SecurityWeek** · Dec 19 · _General awareness item._  
+
 - [Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233)  
   **Microsoft Security Response Center** · Dec 19 · _General awareness item._  
 
@@ -76,19 +79,16 @@
 - [Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096)  
   **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
 
-- [Chromium CVE-2026-153097: Use after free in UI in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097)  
-  **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
-
 ---
 
 ## 🔵 FYI — General Awareness
 
+- [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) — SecurityWeek
+- [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) — The Hacker News
 - [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) — The Hacker News
 - [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) — The Hacker News
 - [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) — BleepingComputer
 - [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/) — BleepingComputer
-- [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) — The Hacker News
-- [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) — Microsoft Security Blog
 
 ---
 
