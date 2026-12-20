@@ -1,6 +1,6 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 13 – December 20, 2026  
-**Generated:** 2026-12-20 05:53 UTC  
+**Generated:** 2026-12-20 11:37 UTC  
 **Items reviewed:** 153  
 
 ## ⚡ Top Actions This Week
@@ -55,6 +55,9 @@
 
 ## 🟠 Important — Review This Week
 
+- [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)  
+  **SecurityWeek** · Dec 20 · _General awareness item._  
+
 - [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)  
   **SecurityWeek** · Dec 19 · _General awareness item._  
 
@@ -74,9 +77,6 @@
   **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
 
 - [Chromium CVE-2026-153202: Use after free in DOM in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202)  
-  **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
-
-- [Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096)  
   **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
 
 ---
