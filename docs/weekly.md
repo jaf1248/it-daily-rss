@@ -1,27 +1,37 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 14 – December 21, 2026  
-**Generated:** 2026-12-21 17:56 UTC  
+**Generated:** 2026-12-21 23:27 UTC  
 **Items reviewed:** 153  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Coinbase data breach exposes customer KYC verification information_  
+   _Yazio data breach exposes personal data of 26.5 million users_  
    Source: BleepingComputer  
 
-2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More_  
+2. **Review and assess impact on your environment.**  
+   _Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages_  
    Source: The Hacker News  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Quest Diagnostics Data Breach Impacts 2.45 Million People_  
-   Source: SecurityWeek  
+   _Coinbase discloses vendor data breach exposing KYC verification info_  
+   Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
 
-### [Coinbase data breach exposes customer KYC verification information](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/)
+### [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 21  
+**Why it matters:** General awareness item.  
+**Recommended action:** Review and assess impact on your environment.  
+
+### [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
@@ -38,16 +48,6 @@
 
 ### [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [British Tax Agency Data Breach Impacts 8.5 Million](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 21  
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
@@ -73,23 +73,23 @@
 - [Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233)  
   **Microsoft Security Response Center** · Dec 19 · _General awareness item._  
 
-- [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)  
-  **BleepingComputer** · Dec 18 · _General awareness item._  
-
 - [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)  
   **The Hacker News** · Dec 18 · _General awareness item._  
+
+- [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200)  
+  **Microsoft Security Response Center** · Dec 18 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration](https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/) — SecurityWeek
-- [LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/) — BleepingComputer
-- [Why Infostealer-Stolen Passwords Outlive the Infection](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/) — BleepingComputer
-- [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) — The Hacker News
-- [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html) — The Hacker News
-- [How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)](https://isc.sans.edu/diary/rss/33644) — SANS Internet Storm Center
+- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) — Krebs on Security
+- [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/) — BleepingComputer
+- [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/) — BleepingComputer
+- [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) — The Hacker News
+- [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) — The Hacker News
+- [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 20 critical · 88 important · 45 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 20 critical · 83 important · 50 FYI_
