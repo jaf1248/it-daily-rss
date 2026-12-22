@@ -1,25 +1,40 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 15 – December 22, 2026  
-**Generated:** 2026-12-22 05:28 UTC  
+**Generated:** 2026-12-22 13:27 UTC  
 **Items reviewed:** 154  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Yazio data breach exposes personal data of 26.5 million users_  
-   Source: BleepingComputer  
+   _1 Million Email Addresses Exposed in Nestle Data Breach_  
+   Source: SecurityWeek  
 
-2. **Review and assess impact on your environment.**  
-   _Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages_  
-   Source: The Hacker News  
+2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _US Charges Two Suspected ShinyHunters Hackers Held in France_  
+   Source: SecurityWeek  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Coinbase discloses vendor data breach exposing KYC verification info_  
+   _US charges ShinyHunters members with operating BreachForums hacker forum_  
    Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 22  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
+**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 22  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 22  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
@@ -36,24 +51,21 @@
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 21  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Quest Diagnostics Data Breach Impacts 2.45 Million People](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
-**Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 21  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 21  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
 ---
 
 ## 🟠 Important — Review This Week
+
+- [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)  
+  **The Hacker News** · Dec 22 · _General awareness item._  
+
+- [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)  
+  **BleepingComputer** · Dec 22 · _General awareness item._  
+
+- [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)  
+  **The Hacker News** · Dec 22 · _General awareness item._  
+
+- [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)  
+  **SecurityWeek** · Dec 22 · _General awareness item._  
 
 - [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)  
   **The Hacker News** · Dec 22 · _General awareness item._  
@@ -67,29 +79,17 @@
 - [Max-Severity Vulnerabilities Patched in Apache Traffic Server](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/)  
   **SecurityWeek** · Dec 21 · _General awareness item._  
 
-- [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)  
-  **BleepingComputer** · Dec 21 · _General awareness item._  
-
-- [GreyNoise Expands Alerting Capabilities Across All Platform Tiers](https://www.greynoise.io/blog/scheduled-and-real-time-alerts)  
-  **GreyNoise Blog** · Dec 21 · _General awareness item._  
-
-- [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)  
-  **SecurityWeek** · Dec 20 · _General awareness item._  
-
-- [Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233)  
-  **Microsoft Security Response Center** · Dec 19 · _General awareness item._  
-
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) — The Hacker News
-- [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html) — The Hacker News
-- [ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33646) — SANS Internet Storm Center
-- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) — Krebs on Security
-- [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/) — BleepingComputer
-- [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/) — BleepingComputer
+- [Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/) — SecurityWeek
+- [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/) — BleepingComputer
+- [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) — The Hacker News
+- [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) — BleepingComputer
+- [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/) — SecurityWeek
+- [Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/) — SecurityWeek
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 20 critical · 82 important · 52 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 17 critical · 85 important · 52 FYI_
