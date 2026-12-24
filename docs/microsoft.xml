@@ -3,8 +3,36 @@
 <channel>
   <title>Joe — Microsoft / Identity / M365</title>
   <description>Microsoft 365, Entra, Exchange, Defender, Teams, and identity platform changes.</description>
-  <lastBuildDate>Wed, 23 Dec 2026 21:02:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:12:22 +0000</lastBuildDate>
   
+<item>
+  <title>🔴 CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability</title>
+  <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
+  <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/cve-2026-142748</guid>
+  <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+  <source>Microsoft Security Response Center</source>
+  <description><![CDATA[<b>Why this matters: Remote-code-execution risk — assess exposure and patch or mitigate quickly.</b><br/>Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security update process.<br/><br/><b>Source:</b> Microsoft Security Response Center &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 10h]]></description>
+</item>
+
+<item>
+  <title>🟠 ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)</title>
+  <link>https://msrc.microsoft.com/update-guide/vulnerability/ADV260003</link>
+  <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/adv260003</guid>
+  <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+  <source>Microsoft Security Response Center</source>
+  <description><![CDATA[<b>Why this matters: Credential/phishing risk — reinforce MFA and watch for suspicious sign-ins.</b><br/>Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. 
+
+An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue.
+
+Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.
+
+### Vulnerability details
+
+AES-GMAC is a counter-mode authentication scheme: its security depends on never using the same nonce twice with the same key. In SMB 3.1.1, the GMAC signing nonce is built from the SMB message ID. Message IDs are unique on a single connection, but they start again when a session is bound to a new connection, and the binding exchange remains on the existing session's signing key. 
+
+An attacker in a position to intercept SMB traffic (a man-in-the-m…<br/><br/><b>Source:</b> Microsoft Security Response Center &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 10h]]></description>
+</item>
+
 <item>
   <title>🟠 Defending against a critical JSON.parse vulnerability in Node.js</title>
   <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
@@ -12,7 +40,7 @@
   <pubDate>Wed, 23 Dec 2026 02:43:08 +0000</pubDate>
   <source>Microsoft Security Blog</source>
   <description><![CDATA[<b>Why this matters: Hospitality-system impact — consider guest services, PMS/POS, and property operations.</b><br/><p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p>
-<p>The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.</p><br/><br/><b>Source:</b> Microsoft Security Blog &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 18h]]></description>
+<p>The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.</p><br/><br/><b>Source:</b> Microsoft Security Blog &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 23h]]></description>
 </item>
 
 <item>
@@ -420,7 +448,7 @@
 <li>Cause impact.</li>
 </ol>
 <img /><em>Figure 1. Each step of an ARTEX attacks takes minutes, and agents run continuously</em>
-<p>This is why blocking alone does…<br/><br/><b>Source:</b> Microsoft 365 Defender Blog &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 1d]]></description>
+<p>This is why blocking alone does…<br/><br/><b>Source:</b> Microsoft 365 Defender Blog &nbsp;|&nbsp; <b>Severity:</b> Critical &nbsp;|&nbsp; <b>Age:</b> 2d]]></description>
 </item>
 
 <item>
@@ -715,24 +743,6 @@
   <title>🟠 Chromium CVE-2026-153232: Buffer overflow in Tint in Google Chrome</title>
   <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232</link>
   <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/cve-2026-153232</guid>
-  <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-  <source>Microsoft Security Response Center</source>
-  <description><![CDATA[<b>Why this matters: Microsoft-platform change — assess user, identity, messaging, or administration impact.</b><br/>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.<br/><br/><b>Source:</b> Microsoft Security Response Center &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
-</item>
-
-<item>
-  <title>🟠 Chromium CVE-2026-153234: Out of bounds read in Video in Google Chrome</title>
-  <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153234</link>
-  <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/cve-2026-153234</guid>
-  <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-  <source>Microsoft Security Response Center</source>
-  <description><![CDATA[<b>Why this matters: Microsoft-platform change — assess user, identity, messaging, or administration impact.</b><br/>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.<br/><br/><b>Source:</b> Microsoft Security Response Center &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
-</item>
-
-<item>
-  <title>🟠 Chromium CVE-2026-153235: Use after free in DOM in Google Chrome</title>
-  <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153235</link>
-  <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/cve-2026-153235</guid>
   <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
   <source>Microsoft Security Response Center</source>
   <description><![CDATA[<b>Why this matters: Microsoft-platform change — assess user, identity, messaging, or administration impact.</b><br/>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.<br/><br/><b>Source:</b> Microsoft Security Response Center &nbsp;|&nbsp; <b>Severity:</b> Important &nbsp;|&nbsp; <b>Age:</b> 5d]]></description>
