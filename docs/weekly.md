@@ -1,6 +1,6 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 20 – December 27, 2026  
-**Generated:** 2026-12-27 00:21 UTC  
+**Generated:** 2026-12-27 06:50 UTC  
 **Items reviewed:** 134  
 
 ## ⚡ Top Actions This Week
