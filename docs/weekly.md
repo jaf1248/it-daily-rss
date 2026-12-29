@@ -1,25 +1,35 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 22 – December 29, 2026  
-**Generated:** 2026-12-29 14:30 UTC  
-**Items reviewed:** 143  
+**Generated:** 2026-12-29 21:43 UTC  
+**Items reviewed:** 144  
 
 ## ⚡ Top Actions This Week
 
 1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Red Hat takes Ansible Galaxy offline following security breach_  
+   _Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack_  
+   Source: The Hacker News  
+
+2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Google confirms hackers stole Gemini 4 AI model code in breach_  
    Source: BleepingComputer  
 
-2. **Validate backups, confirm EDR coverage, and brief incident response team.**  
-   _Industrial Automation Giant Phoenix Contact Hit by Cyberattack_  
-   Source: SecurityWeek  
-
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Citrix discloses breach, urges customers to rotate credentials_  
+   _Red Hat takes Ansible Galaxy offline following security breach_  
    Source: BleepingComputer  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 29  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 29  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
 **Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 29  
@@ -41,55 +51,45 @@
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 29  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 29  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
 ---
 
 ## 🟠 Important — Review This Week
 
-- [Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)  
-  **SecurityWeek** · Dec 29 · _General awareness item._  
-
-- [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)  
-  **The Hacker News** · Dec 29 · _General awareness item._  
-
-- [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)  
-  **The Hacker News** · Dec 29 · _General awareness item._  
-
-- [Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)  
-  **SecurityWeek** · Dec 29 · _General awareness item._  
-
-- [HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)  
-  **SecurityWeek** · Dec 29 · _General awareness item._  
-
-- [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)  
+- [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)  
   **BleepingComputer** · Dec 29 · _General awareness item._  
 
-- [PaperCut Rolls Out Patches for Exploited Zero-Days](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)  
-  **SecurityWeek** · Dec 29 · _General awareness item._  
+- [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)  
+  **BleepingComputer** · Dec 29 · _General awareness item._  
 
-- [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)  
-  **The Hacker News** · Dec 29 · _General awareness item._  
+- [CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
+
+- [CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
+
+- [CVE-2026-119856 Win32k Information Disclosure Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
+
+- [CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
+
+- [CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
+
+- [CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830)  
+  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
 
 ---
 
 ## 🔵 FYI — General Awareness
 
-- [CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/) — SecurityWeek
-- [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html) — The Hacker News
-- [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html) — The Hacker News
-- [Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658) — SANS Internet Storm Center
-- [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/) — BleepingComputer
-- [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html) — The Hacker News
+- [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/) — SecurityWeek
+- [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) — BleepingComputer
+- [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) — The Hacker News
+- [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html) — The Hacker News
+- [ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33660) — SANS Internet Storm Center
+- [Hidden Claude Code data collector used on less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/) — BleepingComputer
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 18 critical · 86 important · 39 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 16 critical · 88 important · 40 FYI_
