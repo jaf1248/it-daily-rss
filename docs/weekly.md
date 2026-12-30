@@ -1,25 +1,35 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 23 – December 30, 2026  
-**Generated:** 2026-12-30 10:16 UTC  
-**Items reviewed:** 141  
+**Generated:** 2026-12-30 18:15 UTC  
+**Items reviewed:** 142  
 
 ## ⚡ Top Actions This Week
 
-1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Oscar Health Data Breaches Impact 8.1 Million People_  
-   Source: SecurityWeek  
+1. **Review access logs for unauthorized sessions; apply vendor patch immediately.**  
+   _Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds_  
+   Source: The Hacker News  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _ezTaxReturn Data Breach Impacts 2.6 Million People_  
-   Source: SecurityWeek  
+   _Apache Software Foundation discloses breach, resets credentials_  
+   Source: BleepingComputer  
 
 3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach_  
-   Source: The Hacker News  
+   _Oscar Health Data Breaches Impact 8.1 Million People_  
+   Source: SecurityWeek  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 30  
+**Why it matters:** General awareness item.  
+**Recommended action:** Review access logs for unauthorized sessions; apply vendor patch immediately.  
+
+### [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
+**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 30  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
 **Source:** SecurityWeek &nbsp;·&nbsp; **Date:** Dec 30  
@@ -41,19 +51,18 @@
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 29  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 29  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
 ---
 
 ## 🟠 Important — Review This Week
+
+- [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)  
+  **SecurityWeek** · Dec 30 · _General awareness item._  
+
+- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)  
+  **The Hacker News** · Dec 30 · _General awareness item._  
+
+- [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)  
+  **BleepingComputer** · Dec 30 · _General awareness item._  
 
 - [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)  
   **BleepingComputer** · Dec 30 · _Potential email disruption for users._  
@@ -70,26 +79,17 @@
 - [CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505)  
   **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
 
-- [CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560)  
-  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
-
-- [CVE-2026-119856 Win32k Information Disclosure Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856)  
-  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
-
-- [CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872)  
-  **Microsoft Security Response Center** · Dec 29 · _General awareness item._  
-
 ---
 
 ## 🔵 FYI — General Awareness
 
+- [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) — BleepingComputer
+- [People Remember how you Make them Feel, (Wed, Dec 30th)](https://isc.sans.edu/diary/rss/33662) — SANS Internet Storm Center
+- [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) — BleepingComputer
+- [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) — BleepingComputer
+- [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) — The Hacker News
 - [Wyoming Becomes Fourth State to Declare Cyber Emergency in December](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/) — SecurityWeek
-- [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/) — BleepingComputer
-- [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) — The Hacker News
-- [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — Krebs on Security
-- [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/) — SecurityWeek
-- [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) — BleepingComputer
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 17 critical · 88 important · 36 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 15 critical · 87 important · 40 FYI_
