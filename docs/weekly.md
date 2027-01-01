@@ -1,25 +1,35 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 25 – January 01, 2027  
-**Generated:** 2027-01-01 02:25 UTC  
-**Items reviewed:** 144  
+**Generated:** 2027-01-01 10:40 UTC  
+**Items reviewed:** 143  
 
 ## ⚡ Top Actions This Week
 
-1. **Validate backups, confirm EDR coverage, and brief incident response team.**  
-   _ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories_  
+1. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
+   _Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets_  
    Source: The Hacker News  
 
 2. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Anthropic confirms failed cyberattacks amid Google AI breach_  
-   Source: BleepingComputer  
+   _Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens_  
+   Source: The Hacker News  
 
-3. **Verify no credential overlap; confirm DLP and SIEM alerting is active.**  
-   _Vail Resorts data breach exposed personal info of 8.9 million guests_  
-   Source: BleepingComputer  
+3. **Validate backups, confirm EDR coverage, and brief incident response team.**  
+   _ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories_  
+   Source: The Hacker News  
 
 ---
 
 ## 🔴 Critical — Immediate Awareness
+
+### [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Jan 01  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
+
+### [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Jan 01  
+**Why it matters:** Potential credential or data exposure.  
+**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
 ### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 **Source:** The Hacker News &nbsp;·&nbsp; **Date:** Jan 01  
@@ -41,19 +51,12 @@
 **Why it matters:** Potential credential or data exposure.  
 **Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
 
-### [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
-**Source:** BleepingComputer &nbsp;·&nbsp; **Date:** Dec 31  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
-### [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
-**Source:** The Hacker News &nbsp;·&nbsp; **Date:** Dec 31  
-**Why it matters:** Potential credential or data exposure.  
-**Recommended action:** Verify no credential overlap; confirm DLP and SIEM alerting is active.  
-
 ---
 
 ## 🟠 Important — Review This Week
+
+- [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)  
+  **The Hacker News** · Jan 01 · _General awareness item._  
 
 - [In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)  
   **SecurityWeek** · Dec 31 · _General awareness item._  
@@ -76,20 +79,17 @@
 - [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)  
   **The Hacker News** · Dec 30 · _General awareness item._  
 
-- [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)  
-  **BleepingComputer** · Dec 30 · _General awareness item._  
-
 ---
 
 ## 🔵 FYI — General Awareness
 
+- [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) — The Hacker News
 - [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) — BleepingComputer
 - [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) — Microsoft Security Blog
 - [SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)](https://isc.sans.edu/diary/rss/33664) — SANS Internet Storm Center
 - [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) — The Hacker News
 - [Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) — SecurityWeek
-- [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) — The Hacker News
 
 ---
 
-_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 20 critical · 81 important · 43 FYI_
+_Auto-generated by [it-daily-rss](https://jaf1248.github.io/it-daily-rss/) · 22 critical · 80 important · 41 FYI_
