@@ -1,6 +1,6 @@
 # IT Weekly Intelligence Briefing
 **Period:** December 25 – January 01, 2027  
-**Generated:** 2027-01-01 10:40 UTC  
+**Generated:** 2027-01-01 18:43 UTC  
 **Items reviewed:** 143  
 
 ## ⚡ Top Actions This Week
@@ -55,6 +55,12 @@
 
 ## 🟠 Important — Review This Week
 
+- [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)  
+  **The Hacker News** · Jan 01 · _General awareness item._  
+
+- [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)  
+  **The Hacker News** · Jan 01 · _General awareness item._  
+
 - [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)  
   **The Hacker News** · Jan 01 · _General awareness item._  
 
@@ -73,22 +79,16 @@
 - [CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746)  
   **Microsoft Security Response Center** · Dec 30 · _General awareness item._  
 
-- [CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337)  
-  **Microsoft Security Response Center** · Dec 30 · _General awareness item._  
-
-- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)  
-  **The Hacker News** · Dec 30 · _General awareness item._  
-
 ---
 
 ## 🔵 FYI — General Awareness
 
+- [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/) — BleepingComputer
+- [Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)](https://isc.sans.edu/diary/rss/33666) — SANS Internet Storm Center
 - [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) — The Hacker News
 - [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) — BleepingComputer
 - [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) — Microsoft Security Blog
 - [SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)](https://isc.sans.edu/diary/rss/33664) — SANS Internet Storm Center
-- [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) — The Hacker News
-- [Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) — SecurityWeek
 
 ---
 
